@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Exclusion of Complex Splashes by Analytic Contour Regularity for SQG and Generalized SQG (PC-16071)"
+message: "If you use this work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: "2026-12-28"
+license: CC-BY-4.0
